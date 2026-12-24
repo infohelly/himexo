@@ -7,11 +7,15 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect rx='14' width='64' height='64' fill='%230b1324'/%3E%3Cpath d='M18 38h28l-3.2-9.6A4 4 0 0 0 39 26H25a4 4 0 0 0-3.8 2.4L18 38Z' fill='%23f59e0b'/%3E%3Ccircle cx='24.5' cy='40.5' r='4.5' fill='%23fff'/%3E%3Ccircle cx='39.5' cy='40.5' r='4.5' fill='%23fff'/%3E%3Cpath d='M20 24h24' stroke='%23fcd34d' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
   <meta name="description" content="Book Pathankot to Dalhousie taxi with Himexo starting at ₹2,499. 24/7 one-way & round-trip cabs from Pathankot Railway Station (PTK/PTKC) with expert hill drivers." />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://www.himexo.com/pathankot-to-dalhousie-taxi.html" />
+  <link rel="canonical" href="https://www.himexo.com/pathankot-to-dalhousie-taxi" />
   <meta property="og:title" content="Pathankot to Dalhousie Taxi | Starting ₹2,499 | Himexo" />
   <meta property="og:description" content="Clean AC Sedan, Ertiga & Innova cabs from Pathankot to Dalhousie (~80 km, 2.5–3 hrs). Instant WhatsApp booking." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.himexo.com/pathankot-to-dalhousie-taxi.html" />
+  <meta property="og:url" content="https://www.himexo.com/pathankot-to-dalhousie-taxi" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 
   <script type="application/ld+json">
@@ -21,7 +25,7 @@
     "name": "Himexo - Pathankot to Dalhousie Taxi",
     "description": "24/7 one-way and round-trip taxi service from Pathankot to Dalhousie via Banikhet.",
     "telephone": "+917650907276",
-    "url": "https://www.himexo.com/pathankot-to-dalhousie-taxi.html",
+    "url": "https://www.himexo.com/pathankot-to-dalhousie-taxi",
     "areaServed": ["Pathankot", "Dalhousie", "Banikhet", "Khajjiar"],
     "openingHours": "Mo-Su 00:00-23:59"
   }
@@ -54,11 +58,14 @@
 <body>
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo" aria-label="Himexo home"><span class="logo-text">Himexo</span></a>
-      <nav class="nav-menu" aria-label="Primary navigation">
-        <a href="index.html#routes" class="nav-link">All Routes</a>
-        <a href="index.html#vehicles" class="nav-link">Fleet</a>
-        <a href="index.html#faq" class="nav-link">FAQ</a>
+      <a href="/" class="logo" aria-label="Himexo home"><span class="logo-text">Himexo</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <a href="/#routes" class="nav-link">All Routes</a>
+        <a href="/#vehicles" class="nav-link">Fleet</a>
+        <a href="/#faq" class="nav-link">FAQ</a>
         <a href="tel:+917650907276" class="btn btn-primary btn-sm nav-cta">Call +91 76509 07276</a>
       </nav>
     </div>
@@ -100,7 +107,7 @@
           <article class="fleet-card fleet-card-featured">
             <h3>SUV (Maruti Ertiga)</h3>
             <p class="fleet-model">Up to 6 passengers • 3–4 bags</p>
-            <p class="fleet-for">Best for families heading to Dalhousie & Khajjiar.</p>
+            <p class="fleet-for">Best for families heading to Dalhousie &amp; Khajjiar.</p>
           </article>
           <article class="fleet-card">
             <h3>Premium SUV (Innova / Crysta)</h3>
@@ -130,9 +137,16 @@
 
   <footer class="footer">
     <div class="container footer-bottom">
-      <p>© Himexo. <a href="index.html">Back to Home</a></p>
+      <p>© Himexo. <a href="/">Back to Home</a></p>
       <p><a href="tel:+917650907276">+91 76509 07276</a></p>
     </div>
   </footer>
+
+  <div class="mobile-actions" aria-label="Quick actions">
+    <a href="tel:+917650907276" class="mobile-action-btn mobile-action-call">Call</a>
+    <a href="https://wa.me/919592910864?text=Hi%20Himexo%2C%20I%20want%20to%20book%20a%20Pathankot%20to%20Dalhousie%20taxi." target="_blank" rel="noopener" class="mobile-action-btn mobile-action-wa">WhatsApp</a>
+  </div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
