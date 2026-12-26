@@ -8,7 +8,7 @@
 (() => {
   "use strict";
 
-  const WHATSAPP_NUMBER = "919592910864";
+  const WHATSAPP_NUMBER = "917832060010";
 
   const SPECIAL_FARES = {
     "Pathankot|Dalhousie": { dzire: 2499, ertiga: 3299, innova: 4299 },
